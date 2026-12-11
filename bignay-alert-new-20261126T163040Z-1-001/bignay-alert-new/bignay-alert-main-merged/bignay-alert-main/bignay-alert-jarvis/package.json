@@ -1,0 +1,20 @@
+{
+  "name": "bignay-alert",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:frontend": "npm --prefix frontend run build",
+    "build": "npm run build:frontend",
+    "dev": "npm run build:frontend && node server.js",
+    "start": "node server.js",
+    "lint": "node --check server.js && node --check server/data.js && node --check server/persistence.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "express": "^5.1.0",
+    "mongodb": "^7.9.1",
+    "web-push": "^4.0.0",
+    "ws": "^8.23.0"
+  }
+}
